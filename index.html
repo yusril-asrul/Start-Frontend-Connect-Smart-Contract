@@ -20,7 +20,9 @@
                         <h3>Account: <span id="display-account">-</span></h3>
                         <div>
                             <hr>
-                            <button class="btn btn-primary px-5">Connect Wallet</button>
+                            <button class="btn btn-primary px-5"  onclick="connectWallet()">
+                                Connect Wallet
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -36,7 +38,7 @@
                                 <h5>Update Number</h5>
                                 <div class="input-group">
                                     <input type="number" class="form-control" id="input-number">
-                                    <button class="btn btn-warning" type="button">Update</button>
+                                    <button class="btn btn-warning" type="button" onclick="updateNumberOnBlockchain()">Update</button>
                                 </div>
                             </div>
                         </div>
@@ -45,7 +47,9 @@
                         <div class="card mb-4 shadow">
                             <div class="card-body">
                                 <h5>Get Number</h5>
-                                <button class="btn btn-primary px-5">Get Number</button>
+                                <button class="btn btn-primary px-5" onclick="getNumberOnBlockchain()">
+                                    Get Number
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -53,6 +57,7 @@
             </div>
         </div>
     </div>
-    
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
